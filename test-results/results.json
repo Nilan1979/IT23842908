@@ -1,0 +1,1473 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\User\\Desktop\\IT23842908\\playwright.config.js",
+    "rootDir": "C:/Users/User/Desktop/IT23842908",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/User/Desktop/IT23842908/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/User/Desktop/IT23842908",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "tests\\singlish-all-tests.spec.js",
+      "file": "tests/singlish-all-tests.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Pos_Fun_0001 - Convert a polite daily-language request with conditional action",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16196,
+                  "error": {
+                    "message": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.",
+                    "stack": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.\n    at C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js:30:16",
+                    "location": {
+                      "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                      "column": 16,
+                      "line": 30
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 28 |\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[90m// Wait for translation text to appear (max 15s)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForFunction(\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m       (selector) \u001b[33m=>\u001b[39m {\n \u001b[90m 32 |\u001b[39m         \u001b[36mconst\u001b[39m el \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mquerySelector(selector)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m         \u001b[36mreturn\u001b[39m el \u001b[33m&&\u001b[39m el\u001b[33m.\u001b[39mtextContent\u001b[33m.\u001b[39mtrim()\u001b[33m.\u001b[39mlength \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                        "column": 16,
+                        "line": 30
+                      },
+                      "message": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.\n\n\u001b[0m \u001b[90m 28 |\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[90m// Wait for translation text to appear (max 15s)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForFunction(\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m       (selector) \u001b[33m=>\u001b[39m {\n \u001b[90m 32 |\u001b[39m         \u001b[36mconst\u001b[39m el \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mquerySelector(selector)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m         \u001b[36mreturn\u001b[39m el \u001b[33m&&\u001b[39m el\u001b[33m.\u001b[39mtextContent\u001b[33m.\u001b[39mtrim()\u001b[33m.\u001b[39mlength \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js:30:16\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "\nTest results saved to: C:\\Users\\User\\Desktop\\IT23842908\\test-results\\custom-results.json\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:04:16.993Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\User\\Desktop\\IT23842908\\test-results\\tests-singlish-all-tests-P-15a7b-est-with-conditional-action\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                    "column": 16,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-19966a469c107b8422ba",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0002 - Convert a greeting followed by an interrogative daily-use sentence",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9497,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0002 output: \"සුබ දහවලක් වේවා! ඔයා මොකද කරන්නේ?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:04:34.871Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-fa1dc2136556eefdbdf3",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0003 - Convert a simple daily-use statement followed by an imperative sentence",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16377,
+                  "error": {
+                    "message": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.",
+                    "stack": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.\n    at C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js:30:16",
+                    "location": {
+                      "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                      "column": 16,
+                      "line": 30
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 28 |\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[90m// Wait for translation text to appear (max 15s)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForFunction(\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m       (selector) \u001b[33m=>\u001b[39m {\n \u001b[90m 32 |\u001b[39m         \u001b[36mconst\u001b[39m el \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mquerySelector(selector)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m         \u001b[36mreturn\u001b[39m el \u001b[33m&&\u001b[39m el\u001b[33m.\u001b[39mtextContent\u001b[33m.\u001b[39mtrim()\u001b[33m.\u001b[39mlength \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                        "column": 16,
+                        "line": 30
+                      },
+                      "message": "TimeoutError: page.waitForFunction: Timeout 15000ms exceeded.\n\n\u001b[0m \u001b[90m 28 |\u001b[39m\n \u001b[90m 29 |\u001b[39m     \u001b[90m// Wait for translation text to appear (max 15s)\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 30 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForFunction(\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 31 |\u001b[39m       (selector) \u001b[33m=>\u001b[39m {\n \u001b[90m 32 |\u001b[39m         \u001b[36mconst\u001b[39m el \u001b[33m=\u001b[39m document\u001b[33m.\u001b[39mquerySelector(selector)\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m         \u001b[36mreturn\u001b[39m el \u001b[33m&&\u001b[39m el\u001b[33m.\u001b[39mtextContent\u001b[33m.\u001b[39mtrim()\u001b[33m.\u001b[39mlength \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js:30:16\u001b[22m"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "\nTest results saved to: C:\\Users\\User\\Desktop\\IT23842908\\test-results\\custom-results.json\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:04:44.656Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\User\\Desktop\\IT23842908\\test-results\\tests-singlish-all-tests-P-cfe67-d-by-an-imperative-sentence\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\User\\Desktop\\IT23842908\\tests\\singlish-all-tests.spec.js",
+                    "column": 16,
+                    "line": 30
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-c743f0d5f3f1e37e2539",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0004 - Convert an imperative sentence with an English abbreviation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3317,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0004 output: \"ඔයා ATM එකෙන් සල්ලි අරන් මට call එකක් ගන්න.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:02.452Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-be576f3abd103ece76bc",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0005 - Convert a slang-based informal response with emphatic expressions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2698,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0005 output: \"එල  සහොදරයා ඔයා ඒක කරා ! සුපිරි ! ජයවේවා!!\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:06.050Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-1259afd9470d29f36c91",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0006 - Convert a medium-length daily-language input with date, future intent, and an interrogative question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2566,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0006 output: \"මට class එක තියෙන්නේ 2026/2/2 . එදාට මම class  එකට ගිහින් එන ගමන් මගේ NIC එකත් අරන්ගෙන  එන්න්න තමයි හිතගෙන  ඉන්නේ . ඔයා මොකද කරන්නේ එනවද class එකට ?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:08.775Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-af586f12f979fcc6b794",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0007 - Convert a polite request sentence with social media platform names",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2849,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0007 output: \"අර ඔයාගෙ tiktok එකේ link එක මට whatsapp කරන්න පුලුවන්ද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:11.375Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-341ae4a0b7ac9f559815",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0008 - Convert a future-tense daily-language sentence with a travel-related question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3311,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0008 output: \"අපි හෙට kandy trip එකක් යනවා ඔයලත් එනවද\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:14.243Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-483cd07d779f2be47f3d",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0009 - Convert a daily-language sentence with quantities and units of measurement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3317,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0009 output: \"අම්ම කිව්වා ඔයාට එන ගමන් හාල් 5kg  , සීනී 2kg අරන් එන්න කියලා.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:17.575Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-a549c12f323d2c11cd88",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0010 - Convert a daily-language sentence expressing doubt with future intent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3369,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0010 output: \"මට හිතෙන්නෙ ඒක  හරියන එකක් නෑ කියල බ්ලමු මම  ටික ටික උත්සාහ කරලා බලන්නම්.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:20.914Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-42c155a65dd5062233d9",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0011 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3138,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0011 output: \"කරුණකරලා මට සමවෙන්න මම ඒක හරියට කරල දෙන්නම් හෙට උදේ 7 වෙන්න කලින්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:24.309Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-f7d5a6bd4c97111b9376",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0012 - Convert a compound daily-language sentence with negation and cause–effect",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2742,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0012 output: \"අද වහින නිසා cricket සෙල්ලම් කරන්න වන්නෙ නැ ඒක නිස අපි ගෙදර යමු\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:27.489Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-4b2f32b9c39b24a719e5",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0013 - Convert a daily-language sentence with a technical term and a polite request",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2619,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0013 output: \"ඔයාගෙ wifi එක off  වෙලා තියෙන්නෙ . ඒක on කරන්න පුලුවන්ද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:30.277Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-99a19c62c6d546f34137",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0014 - Convert a polite financial request with currency value and mixed English terms",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3511,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0014 output: \"ඔයාට පුළුවන්නම් කරුණාකර එනකොට මට Rs 5000 bank එකෙන් අරන්  එනවද? මම ඔයගෙ account එකට සල්ලි ඩන්නම් online\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:32.916Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-37d3d339a3f19d8acb60",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0015 - Convert an imperative daily-language instruction with repeated emphasis",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3191,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0015 output: \"හරි හරි එක හරි ඔයා මල්ලි එක්ක  වහාම  යන්න.  ගිහින් අවිත් මට  call  එකක්  ගන්න.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:36.443Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-5806612a9c885561b215",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0016 - Convert an imperative daily-language sentence with a conditional time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3200,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0016 output: \"මම town එකට ගිහින් එනකම් මල්ලි  සමග සෙල්ලම්  කරන්න.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:39.653Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-c715638d359738f820ea",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0017 - Convert an informal daily-language request expressing urgency",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3556,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0017 output: \"මගේ වාහනෙ හදල  දියන් බන් මට ටිකක් වාහනෙ හදිස්සි.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:42.870Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-fc1744fe034a18f03099",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0018 - Convert a daily-language instruction with mixed English terms and conditional intent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2962,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0018 output: \"අපිහෙට අර document එක fill කරනවා නංගී ඒක fill කරනවනම් මට email  එකක් දාන්න ඔයගෙ details ටික\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:46.443Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-3ae8422277ccd87e2e4c",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0019 - Convert a slang-heavy informal sentence expressing confusion and reassurance",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2474,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0019 output: \"අම්මටසිරි අර වැඩේ මට අමතක උනා බං දැන් මොකද බං ඒකට අපි කරන්නේ මට හිතෙනවා අපිට පුලුවන් කියලා ඒක කරන්න\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:49.426Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-1e38624179ac2f94c915",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0020 - Convert a slang-based celebratory sentence with numeric sports context",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2749,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0020 output: \"ජයවේවා ! මචන් උබ කොහොමහරි 100m දුවලා first place එක ගත්තා සතුටුයිහෙනම් මට මාරම සතුටුයි\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:51.920Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-78b348259a2f8055454d",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0021 - Convert an informal daily-language response with future commitment and closing expression",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2644,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0021 output: \"ඔව්  එක හරි . දැන් මට  නිදිමතයි  මම හෙට උදේම නැගිටල papers ටික කරල දෙන්නම් bye\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:54.687Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-04826a59786c489eb315",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0022 - Convert a greeting with a present activity and a future commitment",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2610,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0022 output: \"ඔයාට කොහොමද ? මම ඔයගේ computer එක හදන ගමන් ඉන්නේ  මම  ඉක්මනට  ඔයට computer එක හදල දෙන්නම්\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:57.348Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-237ff8aafbfc87cb01d6",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0023 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3171,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0023 output: \"නිමන්තක හෙට උදේ 8.00AM වෙනකොට එනවා කියලා මට call කරලා කිව්වා.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:05:59.973Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-fe5cf7c577c7b57cbcda",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_Fun_0024 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2415,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_Fun_0024 output: \"අක්කා අද ගිහින් අනිද්දා දවල්ට එනවා කිව්වා\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:03.164Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-52040071300dcbbad41d",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0001 - Fail to accurately convert a future-tense sentence due to non-standard spelling",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2646,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0001 output: \"මම හෙට ගෙදර එනwආ . ඔයා ඉන්නwඅද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:05.596Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-358fd8c08f3fb06dcbcf",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0002 - Fail to accurately convert an interrogative sentence due to typographical error",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2796,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0002 output: \"ඔයා පොඩ්ඩ්ක් ඉන්න්වද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:08.257Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-e15bd608b348eb419a5e",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0003 - Fail to accurately convert a daily-language sentence due to spelling and grammatical issues",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2613,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0003 output: \"ඩන් මම එනwඅ ඔය පොඩ්ඩක් ඉන්න .\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:11.071Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-aa37cc379d20cf5f2d3f",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0004 - Convert a simple present-tense daily-language statement followed by a question",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2182,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0004 output: \"man school යනවා. ඔයත් එනවද?\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:13.701Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-75376bc51dab2442d363",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0005 - Fail to accurately convert a sentence due to incorrect Singlish spelling",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2777,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0005 output: \"අද මහන්සි වැඩි නිසා මට නිඩිමතෛ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:15.898Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-b6978fc4aaec6e5feefc",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0006 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2922,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0006 output: \"ඨට්ටwඑ   බයනකෛ   breaking  news   ගියෙ  පහු  ගිය  ටිකෙ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:18.689Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-f4e0971a4689f0d125b0",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0007 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2595,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0007 output: \"අඩෝඔ ම්ස්ග්  එකකwඅත් ඩන්න්  bari  උන  බ්න්  මෙ  ටිකෙ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:21.629Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-4f15da53e567d2ff2b43",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0008 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2420,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0008 output: \"Vඅඩක් අති එක්ක් නෙනෙ date ව්ල්ට් register වෙන්න් කිඋව්. ණට්ට්ම් late ගෙව්න්න් වෙන්ව් අන්ම් ම්න්ම් කිඋවෙ.\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:24.242Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-6484d2163af42ef343e8",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0009 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2663,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0009 output: \"ඛලින්  eke  ටික  මෙ පර  ඩල  කරමු  බ්න්  නත්න්ම්  wadi  wඑනw\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:26.680Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-b272e13fbe642132d408",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Neg_Fun_0010 - Convert a polite apology with a future commitment and time reference",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2492,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Neg_Fun_0010 output: \"මෙ  ම්න්  සෙට්  එකත්  එක්ක්  කත  කර   කට්ටිය්ස්ගෙ  අඩහස්   පොඩ්ඩ්ක්  wඅඩ  කරග්න්න්  අමරු  නිස   wඑන  group wල්ට්  join  wඑන්න්  wage   .  ඹොහො  ඩුරට්  ape  group එක   sure  නේ\"\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:29.360Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-ea5226ae3a4148b20e49",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        },
+        {
+          "title": "Pos_UI_0001 - Convert a simple daily-language sentence with mixed English word",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2409,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "TC Pos_UI_0001 output: \"අපි laptop එකෙන් game ගහනවා\"\n"
+                    },
+                    {
+                      "text": "\nTest results saved to: C:\\Users\\User\\Desktop\\IT23842908\\test-results\\custom-results.json\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-01-31T17:06:31.869Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "899d9f0d59913592be24-226f9461b9bac9d3708e",
+          "file": "tests/singlish-all-tests.spec.js",
+          "line": 14,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-01-31T17:04:15.957Z",
+    "duration": 138707.498,
+    "expected": 33,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

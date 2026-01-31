@@ -1,0 +1,290 @@
+[
+  {
+    "tcId": "Pos_Fun_0004",
+    "name": "Convert an imperative sentence with an English abbreviation",
+    "input": "oyaa ATM eken salli aran mata call ekak ganna.",
+    "expectedOutput": "ඔයා ATM එකෙන් සල්ලි අරන් මට call එකක් ගන්න.",
+    "type": "positive",
+    "actualOutput": "ඔයා ATM එකෙන් සල්ලි අරන් මට call එකක් ගන්න.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0005",
+    "name": "Convert a slang-based informal response with emphatic expressions",
+    "input": "ela  sahodharayaa oyaa eeka karaa ! supiri ! jayaveevaa!!",
+    "expectedOutput": "එල  සහොදරයා ඔයා ඒක කරා ! සුපිරි ! ජයවේවා!!",
+    "type": "positive",
+    "actualOutput": "එල  සහොදරයා ඔයා ඒක කරා ! සුපිරි ! ජයවේවා!!",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0006",
+    "name": "Convert a medium-length daily-language input with date, future intent, and an interrogative question",
+    "input": "mata class eka thiyennee 2026/2/2 . edhaata mama class  ekata gihin ena gaman magee NIC ekath arangena  ennna thamayi hithagena  inne . oyaa mokadha karanne enavadha class ekata ?",
+    "expectedOutput": "මට class එක තියෙන්නේ 2026/2/2 . එදාට මම class  එකට ගිහින් එන ගමන් මගේ NIC එකත් අරන්ගෙන  එන්න්න තමයි හිතගෙන  ඉන්නේ . ඔයා මොකද කරන්නේ එනවද class එකට ?",
+    "type": "positive",
+    "actualOutput": "මට class එක තියෙන්නේ 2026/2/2 . එදාට මම class  එකට ගිහින් එන ගමන් මගේ NIC එකත් අරන්ගෙන  එන්න්න තමයි හිතගෙන  ඉන්නේ . ඔයා මොකද කරන්නේ එනවද class එකට ?",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0007",
+    "name": "Convert a polite request sentence with social media platform names",
+    "input": "ara oyaage tiktok ekee link eka mata whatsapp karanna puluvandha?",
+    "expectedOutput": "අර ඔයාගෙ tiktok එකේ link එක මට whatsapp කරන්න පුලුවන්ද?",
+    "type": "positive",
+    "actualOutput": "අර ඔයාගෙ tiktok එකේ link එක මට whatsapp කරන්න පුලුවන්ද?",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0008",
+    "name": "Convert a future-tense daily-language sentence with a travel-related question",
+    "input": "api heta kandy trip ekak yanavaa oyalath enavadha",
+    "expectedOutput": "අපි හෙට kandy trip එකක් යනවා ඔයලත් එනවද",
+    "type": "positive",
+    "actualOutput": "අපි හෙට kandy trip එකක් යනවා ඔයලත් එනවද",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0009",
+    "name": "Convert a daily-language sentence with quantities and units of measurement",
+    "input": "amma kivvaa oyaata ena gaman haal 5kg  , siinii 2kg aran enna kiyalaa.",
+    "expectedOutput": "අම්ම කිව්වා ඔයාට එන ගමන් හාල් 5kg  , සීනී 2kg අරන් එන්න කියලා.",
+    "type": "positive",
+    "actualOutput": "අම්ම කිව්වා ඔයාට එන ගමන් හාල් 5kg  , සීනී 2kg අරන් එන්න කියලා.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0010",
+    "name": "Convert a daily-language sentence expressing doubt with future intent",
+    "input": "mata hithenne eeka  hariyana ekak naee kiyala blamu mama  tika tika uthsaaha karalaa balannam.",
+    "expectedOutput": "මට හිතෙන්නෙ ඒක  හරියන එකක් නෑ කියල බ්ලමු මම  ටික ටික උත්සාහ කරලා බලන්නම්.",
+    "type": "positive",
+    "actualOutput": "මට හිතෙන්නෙ ඒක  හරියන එකක් නෑ කියල බ්ලමු මම  ටික ටික උත්සාහ කරලා බලන්නම්.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0011",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "karuNakaralaa mata samavenna mama eeka hariyata karala dhennam heta udhee 7 venna kalin",
+    "expectedOutput": "කරුණකරලා මට සමවෙන්න මම ඒක හරියට කරල දෙන්නම් හෙට උදේ 7 වෙන්න කලින්",
+    "type": "positive",
+    "actualOutput": "කරුණකරලා මට සමවෙන්න මම ඒක හරියට කරල දෙන්නම් හෙට උදේ 7 වෙන්න කලින්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0012",
+    "name": "Convert a compound daily-language sentence with negation and cause–effect",
+    "input": "adha vahina nisaa cricket sellam karanna vanne nae eeka nisa api gedhara yamu",
+    "expectedOutput": "අද වහින නිසා cricket සෙල්ලම් කරන්න වන්නෙ නැ ඒක නිස අපි ගෙදර යමු",
+    "type": "positive",
+    "actualOutput": "අද වහින නිසා cricket සෙල්ලම් කරන්න වන්නෙ නැ ඒක නිස අපි ගෙදර යමු",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0013",
+    "name": "Convert a daily-language sentence with a technical term and a polite request",
+    "input": "oyaage wifi eka off  velaa thiyenne . eeka on karanna puluvandha?",
+    "expectedOutput": "ඔයාගෙ wifi එක off  වෙලා තියෙන්නෙ . ඒක on කරන්න පුලුවන්ද?",
+    "type": "positive",
+    "actualOutput": "ඔයාගෙ wifi එක off  වෙලා තියෙන්නෙ . ඒක on කරන්න පුලුවන්ද?",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0014",
+    "name": "Convert a polite financial request with currency value and mixed English terms",
+    "input": "oyaata puLuvannam karuNaakara enakota mata Rs 5000 bank eken aran  enavadha? mama oyage account ekata salli dannam online",
+    "expectedOutput": "ඔයාට පුළුවන්නම් කරුණාකර එනකොට මට Rs 5000 bank එකෙන් අරන්  එනවද? මම ඔයගෙ account එකට සල්ලි ඩන්නම් online",
+    "type": "positive",
+    "actualOutput": "ඔයාට පුළුවන්නම් කරුණාකර එනකොට මට Rs 5000 bank එකෙන් අරන්  එනවද? මම ඔයගෙ account එකට සල්ලි ඩන්නම් online",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0015",
+    "name": "Convert an imperative daily-language instruction with repeated emphasis",
+    "input": "hari hari eka hari oyaa malli ekka  vahaama  yanna.  gihin avith mata  call  ekak  ganna.",
+    "expectedOutput": "හරි හරි එක හරි ඔයා මල්ලි එක්ක  වහාම  යන්න.  ගිහින් අවිත් මට  call  එකක්  ගන්න.",
+    "type": "positive",
+    "actualOutput": "හරි හරි එක හරි ඔයා මල්ලි එක්ක  වහාම  යන්න.  ගිහින් අවිත් මට  call  එකක්  ගන්න.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0016",
+    "name": "Convert an imperative daily-language sentence with a conditional time reference",
+    "input": "mama town ekata gihin enakam malli  samaga sellam  karanna.",
+    "expectedOutput": "මම town එකට ගිහින් එනකම් මල්ලි  සමග සෙල්ලම්  කරන්න.",
+    "type": "positive",
+    "actualOutput": "මම town එකට ගිහින් එනකම් මල්ලි  සමග සෙල්ලම්  කරන්න.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0017",
+    "name": "Convert an informal daily-language request expressing urgency",
+    "input": "magee vaahane hadhala  dhiyan ban mata tikak vaahane hadhissi.",
+    "expectedOutput": "මගේ වාහනෙ හදල  දියන් බන් මට ටිකක් වාහනෙ හදිස්සි.",
+    "type": "positive",
+    "actualOutput": "මගේ වාහනෙ හදල  දියන් බන් මට ටිකක් වාහනෙ හදිස්සි.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0018",
+    "name": "Convert a daily-language instruction with mixed English terms and conditional intent",
+    "input": "apiheta ara document eka fill karanavaa nQQgii eeka fill karanavanam mata email  ekak dhaanna oyage details tika",
+    "expectedOutput": "අපිහෙට අර document එක fill කරනවා නංගී ඒක fill කරනවනම් මට email  එකක් දාන්න ඔයගෙ details ටික",
+    "type": "positive",
+    "actualOutput": "අපිහෙට අර document එක fill කරනවා නංගී ඒක fill කරනවනම් මට email  එකක් දාන්න ඔයගෙ details ටික",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0019",
+    "name": "Convert a slang-heavy informal sentence expressing confusion and reassurance",
+    "input": "ammatasiri ara vaedee mata amathaka unaa bqq dhaen mokadha bqq eekata api karannee mata hithenavaa apita puluvan kiyalaa eeka karanna",
+    "expectedOutput": "අම්මටසිරි අර වැඩේ මට අමතක උනා බං දැන් මොකද බං ඒකට අපි කරන්නේ මට හිතෙනවා අපිට පුලුවන් කියලා ඒක කරන්න",
+    "type": "positive",
+    "actualOutput": "අම්මටසිරි අර වැඩේ මට අමතක උනා බං දැන් මොකද බං ඒකට අපි කරන්නේ මට හිතෙනවා අපිට පුලුවන් කියලා ඒක කරන්න",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0020",
+    "name": "Convert a slang-based celebratory sentence with numeric sports context",
+    "input": "jayaveevaa ! machan uba kohomahari 100m dhuvalaa first place eka gaththaa sathutuyihenam mata maarama sathutuyi",
+    "expectedOutput": "ජයවේවා ! මචන් උබ කොහොමහරි 100m දුවලා first place එක ගත්තා සතුටුයිහෙනම් මට මාරම සතුටුයි",
+    "type": "positive",
+    "actualOutput": "ජයවේවා ! මචන් උබ කොහොමහරි 100m දුවලා first place එක ගත්තා සතුටුයිහෙනම් මට මාරම සතුටුයි",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0021",
+    "name": "Convert an informal daily-language response with future commitment and closing expression",
+    "input": "ov  eka hari . dhaen mata  nidhimathayi  mama heta udheema naegitala papers tika karala dhennam bye",
+    "expectedOutput": "ඔව්  එක හරි . දැන් මට  නිදිමතයි  මම හෙට උදේම නැගිටල papers ටික කරල දෙන්නම් bye",
+    "type": "positive",
+    "actualOutput": "ඔව්  එක හරි . දැන් මට  නිදිමතයි  මම හෙට උදේම නැගිටල papers ටික කරල දෙන්නම් bye",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0022",
+    "name": "Convert a greeting with a present activity and a future commitment",
+    "input": "oyaata kohomadha ? mama oyagee computer eka hadhana gaman inne  mama  ikmanata  oyata computer eka hadhala dhennam",
+    "expectedOutput": "ඔයාට කොහොමද ? මම ඔයගේ computer එක හදන ගමන් ඉන්නේ  මම  ඉක්මනට  ඔයට computer එක හදල දෙන්නම්",
+    "type": "positive",
+    "actualOutput": "ඔයාට කොහොමද ? මම ඔයගේ computer එක හදන ගමන් ඉන්නේ  මම  ඉක්මනට  ඔයට computer එක හදල දෙන්නම්",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0023",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "nimanthaka heta udhee 8.00AM venakota enavaa kiyalaa mata call karalaa kivvaa.",
+    "expectedOutput": "නිමන්තක හෙට උදේ 8.00AM වෙනකොට එනවා කියලා මට call කරලා කිව්වා.",
+    "type": "positive",
+    "actualOutput": "නිමන්තක හෙට උදේ 8.00AM වෙනකොට එනවා කියලා මට call කරලා කිව්වා.",
+    "status": "passed"
+  },
+  {
+    "tcId": "Pos_Fun_0024",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "akkaa adha gihin anidhdhaa dhavalta enavaa kivvaa",
+    "expectedOutput": "අක්කා අද ගිහින් අනිද්දා දවල්ට එනවා කිව්වා",
+    "type": "positive",
+    "actualOutput": "අක්කා අද ගිහින් අනිද්දා දවල්ට එනවා කිව්වා",
+    "status": "passed"
+  },
+  {
+    "tcId": "Neg_Fun_0001",
+    "name": "Fail to accurately convert a future-tense sentence due to non-standard spelling",
+    "input": "mama heta gedhara enawaa . oyaa innawadha?",
+    "expectedOutput": "මම හෙට ගෙදර එනවා . ඔයා ඉන්නවද?",
+    "type": "negative",
+    "actualOutput": "මම හෙට ගෙදර එනwආ . ඔයා ඉන්නwඅද?",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0002",
+    "name": "Fail to accurately convert an interrogative sentence due to typographical error",
+    "input": "oyaa poddk innvadha?",
+    "expectedOutput": "ඔයා පොඩ්ඩක් ඉන්නවද?",
+    "type": "negative",
+    "actualOutput": "ඔයා පොඩ්ඩ්ක් ඉන්න්වද?",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0003",
+    "name": "Fail to accurately convert a daily-language sentence due to spelling and grammatical issues",
+    "input": "dan mama enawa oya poddak inna .",
+    "expectedOutput": "දැන් මම එනවා ඔයා පොඩ්ඩක් ඉන්න .",
+    "type": "negative",
+    "actualOutput": "ඩන් මම එනwඅ ඔය පොඩ්ඩක් ඉන්න .",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0004",
+    "name": "Convert a simple present-tense daily-language statement followed by a question",
+    "input": "man school yanavaa. oyath enavadha?",
+    "expectedOutput": "මං school යනවා. ඔයත් එනවද?",
+    "type": "negative",
+    "actualOutput": "man school යනවා. ඔයත් එනවද?",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0005",
+    "name": "Fail to accurately convert a sentence due to incorrect Singlish spelling",
+    "input": "adha mahansi vaedi nisaa mata nidimathai",
+    "expectedOutput": "අද මහන්සි වැඩි නිසා මට නිදිමතයි",
+    "type": "negative",
+    "actualOutput": "අද මහන්සි වැඩි නිසා මට නිඩිමතෛ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0006",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "Tattwe   bayanakai   breaking  news   giye  pahu  giya  tike",
+    "expectedOutput": "තත්ත්වෙ   භයානකයි   breaking  news   ගියෙ  පහු  ගිය  ටිකෙ",
+    "type": "negative",
+    "actualOutput": "ඨට්ටwඑ   බයනකෛ   breaking  news   ගියෙ  පහු  ගිය  ටිකෙ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0007",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "Adooo msg  ekakwath dann  bari  una  bn  me  tike",
+    "expectedOutput": "අඩෝ msg  එකක්වත් ඩන්න  bari  උනා  බන්  මෙ  ටිකෙ",
+    "type": "negative",
+    "actualOutput": "අඩෝඔ ම්ස්ග්  එකකwඅත් ඩන්න්  bari  උන  බ්න්  මෙ  ටිකෙ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0008",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "Vadak athi ekk nene date vlt register venn kiuv. Nattm late gevnn venv anm mnm kiuve.",
+    "expectedOutput": "වැඩක් අති එකක් නේ නේ date වලට register වෙන්න කිව්වා. නත්ත්නම් late ගෙවන්න වෙනව අනම් මනම් කිව්වේ.",
+    "type": "negative",
+    "actualOutput": "Vඅඩක් අති එක්ක් නෙනෙ date ව්ල්ට් register වෙන්න් කිඋව්. ණට්ට්ම් late ගෙව්න්න් වෙන්ව් අන්ම් ම්න්ම් කිඋවෙ.",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0009",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "Kalin  eke  tika  me para  dala  karamu  bn  nathnm  wadi  wenw",
+    "expectedOutput": "කලින්  eke  ටික  මෙ පර  දාලා  කරමු  බන්  නැත්ත්නම්  වැඩි  වෙනවා",
+    "type": "negative",
+    "actualOutput": "ඛලින්  eke  ටික  මෙ පර  ඩල  කරමු  බ්න්  නත්න්ම්  wadi  wඑනw",
+    "status": "failed"
+  },
+  {
+    "tcId": "Neg_Fun_0010",
+    "name": "Convert a polite apology with a future commitment and time reference",
+    "input": "Me  mn  set  ekath  ekk  katha  kara   kattiysge  adahas   poddk  wada  karagnn  amaru  nisa   wena  group wlt  join  wenn  wage   .  Boho  durat  ape  group eka   sure  ne",
+    "expectedOutput": "මෙ  මං  සෙට්  එකත්  එක්ක  කතා  කරා   කට්ටියගෙ  අදහස්   පොඩ්ඩක්  වැඩ  කරගන්න  අමාරු  නිසා   වෙන  group වලට  join  වෙන්න  වගේ  .  බොහෝ  දුරට  ape  group එක   sure  නැ",
+    "type": "negative",
+    "actualOutput": "මෙ  ම්න්  සෙට්  එකත්  එක්ක්  කත  කර   කට්ටිය්ස්ගෙ  අඩහස්   පොඩ්ඩ්ක්  wඅඩ  කරග්න්න්  අමරු  නිස   wඑන  group wල්ට්  join  wඑන්න්  wage   .  ඹොහො  ඩුරට්  ape  group එක   sure  නේ",
+    "status": "failed"
+  },
+  {
+    "tcId": "Pos_UI_0001",
+    "name": "Convert a simple daily-language sentence with mixed English word",
+    "input": "api laptop eken game gahanavaa",
+    "expectedOutput": "අපි laptop එකෙන් game ගහනවා",
+    "type": "positive",
+    "actualOutput": "අපි laptop එකෙන් game ගහනවා",
+    "status": "passed"
+  }
+]
